@@ -1,0 +1,9 @@
+.swiper-pagination-bullet-active {
+  background: #b45309 !important; /* amber-700 color */
+  transform: scale(1.2);
+}
+
+.swiper-pagination-bullet {
+  background: #3b5d50; /* green theme color */
+  margin: 0 6px !important;
+}
